@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.secret
+*.key
+
+# Local/private data
+data/private/
+data/archive/
+data/db/
+data/market/
+data/cache/
+reports/
+
+# Data exports
+*.sqlite
+*.sqlite3
+*.db
+*.parquet
+*.feather
+*.csv
+*.tsv
+*.xlsx
+
+# Browser automation state
+playwright/.auth/
+browser-profile/
+storage_state*.json
+
+# Logs
+*.log
+logs/
+
