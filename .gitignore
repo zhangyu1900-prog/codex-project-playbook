@@ -1,0 +1,22 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local scratch
+.tmp/
+tmp/
+
+# Generated exports
+dist/
+site/
+
+# Private local notes
+private/
+*.secret
+*.key
+.env
+.env.*
+!.env.example
+
