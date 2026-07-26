@@ -32,7 +32,7 @@
 - [新项目启动模板](templates/new-project-starter.md)
 - [AGENTS 示例](templates/AGENTS.example.md)
 - [Python 本地数据 .gitignore 示例](templates/gitignore-python-local-data.example)
-- [Windows pytest conftest 示例](templates/pytest-conftest-windows.py)
+- [Windows Python 测试卫生探针](templates/test_windows_python_hygiene.py)
 - [pytest pyproject 示例](templates/pyproject-pytest.example.toml)
 
 ## 检查清单
@@ -47,4 +47,4 @@
 
 ## 发布状态
 
-当前版本是本地首版草稿。发布到 GitHub 前，请确认仓库名、License、账号和可见性。
+本仓库已公开发布。示例规则应以当前工具链的真实验证结果为准；环境变化时优先更新探针、适用边界和回退条件，避免把一次性故障写成永久规则。

@@ -1,5 +1,5 @@
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
-addopts = "-p no:cacheprovider"
-
+tmp_path_retention_policy = "failed"
+tmp_path_retention_count = "2"
